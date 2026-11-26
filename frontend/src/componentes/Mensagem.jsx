@@ -1,0 +1,8 @@
+export default function Mensagem({ tipo = "erro", children }) {
+  if (!children) return null;
+  return (
+    <div className={`msg msg-${tipo}`} role={tipo === "erro" ? "alert" : "status"}>
+      {children}
+    </div>
+  );
+}
